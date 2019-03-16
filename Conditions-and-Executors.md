@@ -1,4 +1,4 @@
-With [conditions](https://github.com/Draww/SuperRankup/wiki/_new#conditions) and [executors](https://github.com/Draww/SuperRankup/wiki/_new#executors) you will be able to completely control the rank jump process. How much money the player has, how much item has. you'il be able to run conditions like that and you can do things you want to do after rank has been raised, like sending messages, giving items.
+With [conditions](https://github.com/Draww/SuperRankup/wiki/Conditions-and-Executors#conditions) and [executors](https://github.com/Draww/SuperRankup/wiki/Conditions-and-Executors#executors) you will be able to completely control the rank jump process. How much money the player has, how much item has. you'il be able to run conditions like that and you can do things you want to do after rank has been raised, like sending messages, giving items.
 
 ---
 
