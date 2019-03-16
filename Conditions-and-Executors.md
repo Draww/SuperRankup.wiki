@@ -167,3 +167,61 @@ executors:
         material: APPLE
         amount: 3
 ```
+
+---
+
+### A complete example:
+```yml
+example_rank1:
+  group: example_group
+  queue: 1
+  icon:
+    low:
+      template: custom_low
+    jump:
+      material: DIAMOND_BLOCK:0
+      amount: 1
+      name: '&b%rank%'
+      lores:
+        - "&aYou need $1500 to raise your rank."
+    high:
+      template: custom_high
+    equal:
+      template: custom_equal
+  conditions:
+    cond_1:
+      queue: 1
+      type: MONEY
+      message: "&cYou don't have enough money [&e%value%&c]"
+      data:
+        value: 1500.00
+    cond_2:
+      queue: 2
+      type: HAS_ITEM
+      message: "&cYou don't have %item.amount% %item.material%."
+      data:
+        item:
+          material: APPLE
+          amount: 3
+  executors:
+    exec_1:
+      queue: 1
+      type: MESSAGE
+      data:
+        value: "&aRank Up! &6%rank_group%"
+    exec_2:
+      queue: 2
+      type: REMOVE_ITEM
+      data:
+        item:
+          material: APPLE
+          amount: 3
+    exec_3:
+      queue: 3
+      type: GIVE_ITEM
+      data:
+        item:
+          material: DIAMOND_BLOCK
+          amount: 3
+          name: "&b%rank_group% Gift 1"
+```
