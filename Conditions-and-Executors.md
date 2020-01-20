@@ -29,7 +29,7 @@ conditions:
 conditions:
   example_cond:
     queue: 1
-    type: HAS_ITEM
+    type: ITEM
     message: "&cYou don't have %item.amount% %item.material%" #<--- the values "%item.amount%" and "%item.material%" comes from below.
     item:
       material: APPLE
