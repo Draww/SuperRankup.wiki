@@ -153,6 +153,22 @@ executors:
       amount: 3
 ```
 
+* ##### run javascript code (nashorn, javascript)
+```yml
+executors:
+  example_exec:
+    queue: 1
+    type: JS
+    file: file_name #<--- it should be in the scripts file.
+    #value: | #<--- or u can write direct value
+      player.sendMessage(TextUtil.colorize("&aTest"));
+```
+file_name.js
+```js
+player.sendMessage(TextUtil.colorize("&bHello, " + player.getName()));
+bukkitServer.broadcastMessage("SuperRankup is being used on this server.");
+```
+
 ---
 
 ### A complete example:
