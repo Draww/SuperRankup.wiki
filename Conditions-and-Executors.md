@@ -198,7 +198,7 @@ example_rank1:
     cond_2:
       queue: 2
       type: HAS_ITEM
-      message: "&cYou don't have %item.amount% %item.material%.
+      message: "&cYou don't have %item.amount% %item.material%."
       item:
         material: APPLE
         amount: 3
