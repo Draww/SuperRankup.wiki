@@ -161,7 +161,7 @@ executors:
     type: JS
     file: file_name #<--- it should be in the scripts file.
     #value: | #<--- or u can write direct value
-      player.sendMessage(TextUtil.colorize("&aTest"));
+      #player.sendMessage(TextUtil.colorize("&aTest"));
 ```
 file_name.js
 ```js
