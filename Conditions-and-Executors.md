@@ -36,6 +36,16 @@ conditions:
       amount: 3
 ```
 
+* ##### PlayTime `It is used to check the player's play time`
+```yml
+conditions:
+  example_cond:
+    queue: 1
+    type: PLAY_TIME
+    message: "&cYour playing time is insufficient. %reqTime% required. now %onlineTime%"
+    time: 86400 # second
+```
+
 ---
 
 ### Executors:
